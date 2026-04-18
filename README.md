@@ -3,6 +3,18 @@
 A small WPF Sudoku application targeting .NET 10.  
 Classic single-player Sudoku with configurable display options, persistent stats, save/load, and a retro victory screen.
 
+## Background
+
+Back in 2014–2017, when I studied computer science, one of our assignments was to build a Sudoku application. We had about two weeks to complete it, and like most students at the time, a lot of the work involved digging through documentation and Stack Overflow to piece together a working solution.
+
+Revisiting the same idea in 2026 felt like a good way to reflect on how both my own skills and the development landscape have evolved. This version was built over a few focused evening sessions using modern tools such as Visual Studio and GitHub Copilot.
+
+The goal wasn’t just to recreate the assignment, but to build a more complete and polished application with proper structure, persistence, and a better user experience.
+
+It’s interesting to see how the process has changed. What used to take weeks of searching and trial-and-error can now be accelerated significantly. The important part, however, is still the same: understanding the code, shaping the architecture, and turning ideas into a working product.
+
+---
+
 ## Features
 - Generate playable Sudoku puzzles with solution.
 - Editable 9x9 grid with highlighting for rule violations.
