@@ -50,3 +50,18 @@ From Visual Studio:
 - Exit: Ctrl+Q
 
 Options are available under File → Options... to change font and margin.
+
+## Screenshots
+
+| Main Board | Validation |
+|-----------|-----------|
+| ![](screenshots/main-board.png) | ![](screenshots/validation.png) |
+
+| Victory Screen | Settings |
+|---------------|----------|
+| ![](screenshots/victory.png) | ![](screenshots/settings.png) |
+
+| Stats | Tab |
+|---------------|----------|
+| ![](screenshots/stats.png) | ![](screenshots/tab-features.png) |
+
