@@ -23,6 +23,7 @@ It’s interesting to see how the process has changed. What used to take weeks o
 - Persistent settings (font family, font size, sudoku margin) stored in AppData.
 - Persistent stats (completed puzzles, last win) stored in AppData.
 - Save/Load puzzles to JSON, print to PDF.
+- Custom icon .ico file
 
 ## Requirements
 - Windows
